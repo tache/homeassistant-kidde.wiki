@@ -3,4 +3,4 @@ Welcome to the homeassistant-kidde wiki!
 
 Development 👨‍💻
 
-* Using the Kidde API
+* [Working with the Kidde API](https://github.com/tache/homeassistant-kidde/wiki/Working-with-the-Kidde-API)
