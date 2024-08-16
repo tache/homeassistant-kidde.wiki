@@ -40,7 +40,6 @@ The Requesst Headers are as follows. Note that your `access_token` from the Auth
 homeboy-app-platform: android
 homeboy-app-version: 4.0.12
 homeboy-app-platform-version: 12
-homeboy-app-id: afc41e9816b1f0d7
 homeboy-app-brand: google
 homeboy-app-device: sdk_gphone64_x86_64
 homeboy-app: com.kidde.android.monitor1
