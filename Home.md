@@ -5,6 +5,7 @@ Using the Integration 🏠
 
 * [Device Removal](https://github.com/tache/homeassistant-kidde/wiki/Device-Removal)
 * [Battery Alerts](https://github.com/tache/homeassistant-kidde/wiki/Battery-Alerts)
+* [Update Interval](https://github.com/tache/homeassistant-kidde/wiki/Update-Interval)
 
 Development 👨‍💻
 
