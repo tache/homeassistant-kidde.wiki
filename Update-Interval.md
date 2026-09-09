@@ -1,8 +1,5 @@
-> ⚠️ **UNDER DEVELOPMENT** — This page documents the options flow added for
-> [#135](https://github.com/tache/homeassistant-kidde/issues/135), which is not
-> in a published release yet. The steps below apply to v0.2.2 and later. On
-> v0.2.1 and earlier there is no "Configure" button; see
-> [Older installs](#older-installs) at the bottom.
+> **Requires v0.2.2 or later.** On v0.2.1 and earlier there is no "Configure"
+> button; see [Older installs](#older-installs) at the bottom.
 
 # Update Interval
 
